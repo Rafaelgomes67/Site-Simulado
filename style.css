@@ -1,0 +1,268 @@
+body {
+    font-family: "Poppins", sans-serif;
+    overflow-y: hidden;
+    color: white;
+}
+*{
+    margin: 0;
+}
+/*------------------------------------------------------- PARTE 1 --------------------------------------------------------------------*/
+
+.sec01 {
+    margin: auto;
+}
+h1{
+    font-size: 60px;
+}
+.parte-black {
+    background-color: black;
+    width: 35%;
+    height: 125px;
+    position: relative;
+}
+
+.whitespace {
+    color: white;
+    position: relative;
+    padding-left: 75%;
+    padding-top: 7.5%;
+    position: absolute;
+}
+
+.banner {
+    background-color: white;
+    padding-left: 55%;
+    padding-top: -10%;
+    position: relative;
+    top: 25px;
+    right: 50px;
+}
+
+li {
+    display: inline-block;
+    width: 11%;
+}
+
+.elemento1{
+    position: relative;
+    top: 50px;
+    right: -60px;
+    font-size: 30px;
+    font-weight: 100;
+}
+.elemento {
+    color: black;
+    text-decoration: none;
+    
+}
+.elemento2{
+    position: relative;
+    top: 60px;
+    right: 30px;
+    z-index: 1;
+    font-weight: 100;
+}
+.elemento3{
+    top: 80px;
+    right: 1px;
+    position: relative;
+    font-size: 0.9em;
+    font-weight: 100;
+}
+.elemento4{
+    top: 100px;
+    right: -30px;
+    position: relative;
+    font-size: 1.5em;
+    font-weight: 100;
+}
+.parte-amarela{
+    position: absolute;
+    background-color: rgb(255, 217, 0);
+    width: 100px;
+    height: 50px;
+    top: -35px;
+    right: -50px;
+    opacity: 0.7;
+}
+.linha{
+    position: relative;
+    top:10px;
+    right: -55px;
+    color: white;
+}
+.el1 {
+    text-decoration: underline 4px yellow;
+    margin-top: -115px;
+    position: absolute;
+}
+
+.el2 {
+    display: inline-block;
+    color: black;
+    margin-top: -115px;
+    position: absolute;
+}
+
+.el3 {
+    display: inline-block;
+    color: black;
+    margin-top: -115px;
+    position: absolute;
+}
+
+.el4 {
+    display: inline-block;
+    color: black;
+    margin-top: -115px;
+    position: absolute;
+}
+
+.el5 {
+    display: inline-block;
+    color: black;
+    margin-top: -115px;
+    position: absolute;
+}
+
+.el6 {
+    display: inline-block;
+    color: black;
+    margin-top: -115px;
+    position: absolute;
+}
+
+/*------------------------------------------------------- PARTE 2 --------------------------------------------------------------------*/
+.sec02 {
+    margin: auto;
+}
+
+.parte-preta {
+    background-color: black;
+    width: 30%;
+    height: 467px;
+    color: white;
+    position: relative;
+    top: -67px;
+}
+
+.parte-imagem {
+    background-image: url(imagens/principal.png);
+    width: 600PX;
+    height: 300px;
+    position: absolute;
+    top: 122px;
+    left: 480px;
+    width: 75%;
+    height: 44.6%;
+}
+
+.elemento1 {
+    position: relative;
+    margin-left: 10%;
+    text-decoration: underline 4px yellow;
+}
+
+.elemento2 {
+    position: relative;
+    margin-left: 25%;
+    font-size: 20px;
+}
+
+.elemento3 {
+    position: relative;
+    margin-left: 20%;
+}
+
+.elemento4 {
+    position: relative;
+    margin-left: 20%;
+}
+
+.parte-amarela {
+    position: relative;
+}
+
+
+/*------------------------------------------------------- PARTE 3 --------------------------------------------------------------------*/
+
+.sec03 {
+
+    background-color: black;
+    opacity: 0.9;
+    padding-top: 10%;
+    height: 244px;
+    position: relative;
+    top: -67px;
+}
+
+.esquerda {
+    position: relative;
+    display: inline-block;
+    left: 5%;
+    top: -43%;
+}
+
+.esquerda-meio {
+    position: relative;
+    display: inline-block;
+    left: 15%;
+    top: -85%;
+}
+
+.meio {
+    position: relative;
+    display: inline-block;
+    left: 25%;
+    top: -85%;
+}
+
+.direita {
+    position: relative;
+    display: inline-block;
+    left: 35%;
+    top: -95%;
+}
+
+p {
+    color: gainsboro;
+}
+.iconefinal{
+    position: relative;
+    fill: white;
+    width: 20px;
+    top: 28px;
+    right: 30px;
+}
+.ssl1{
+    position: relative;
+    top: 25px;
+}
+.ssl2{
+    position: relative;
+    top: 50px;
+}
+.ssl3{
+    position: relative;
+    top: 75px;
+}
+.space{
+    margin: 15px;
+}
+.iconee{
+    top: 60px;
+    width: 50px;
+    position: relative;
+    fill: white;
+    cursor: pointer;
+}
+.oloco2{
+    position: relative;
+    top: 0px;
+    right: -90px;
+}
+.oloco3{
+    position: relative;
+    top: -55px;
+    right: -180px;
+}
